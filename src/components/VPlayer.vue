@@ -582,11 +582,7 @@
     border-radius: 0;
     overflow: hidden;
     background-color: #000;
-    font-family:
-      Inter,
-      system-ui,
-      -apple-system,
-      sans-serif;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
     color: #fff;
     user-select: none;
     box-sizing: border-box;
